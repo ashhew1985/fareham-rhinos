@@ -1,6 +1,19 @@
 {
   "stories": [
     {
+      "id": "2026-regional-league-round-one",
+      "date": "2026-11-29",
+      "category": "Match Report",
+      "title": "Rhinos Black open regional league with two wins",
+      "summary": "Black beat Rhinos Blue and Guildford Inferno in the opening South-East Regional League round, while Blue narrowly lost to Portsmouth Destroyers.",
+      "body": [
+        "Fareham Rhinos Black and Blue began their 2026/27 South-East Regional League Division 1 campaigns on Sunday 29 November.",
+        "Black won the club derby 73–46 before beating Guildford Inferno 71–35. Blue also faced Portsmouth Destroyers, losing a close match 51–55.",
+        "After the opening round, Black sit second with two wins and eight league points, while Blue are fourth with three league points. The official competition records confirm all three results."
+      ],
+      "source": "https://www.tchoukball.org.uk/tch/serl1-2027/"
+    },
+    {
       "id": "2026-national-league-round-two",
       "date": "2026-11-22",
       "category": "Match Report",
