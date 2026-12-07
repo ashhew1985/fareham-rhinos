@@ -373,6 +373,54 @@
       "type": "match",
       "status": "completed",
       "teamLogo": "FAREHAM_RHINOS_LOGO.png"
+    },
+    {
+      "id": "2026-11-29-reg-black-blue",
+      "date": "2026-11-29",
+      "time": "11:00",
+      "season": "2026/27",
+      "competition": "South-East Regional League Division 1",
+      "team": "Rhinos Black",
+      "opponent": "Rhinos Blue",
+      "rhinosScore": 73,
+      "opponentScore": 46,
+      "source": "https://www.tchoukball.org.uk/tch/serl1-2027/",
+      "type": "match",
+      "status": "completed",
+      "teamLogo": "FAREHAM_RHINOS_LOGO.png",
+      "opponentLogo": "FAREHAM_RHINOS_LOGO.png"
+    },
+    {
+      "id": "2026-11-29-reg-blue-destroyers",
+      "date": "2026-11-29",
+      "time": "13:00",
+      "season": "2026/27",
+      "competition": "South-East Regional League Division 1",
+      "team": "Rhinos Blue",
+      "opponent": "Portsmouth Destroyers",
+      "rhinosScore": 51,
+      "opponentScore": 55,
+      "source": "https://www.tchoukball.org.uk/tch/serl1-2027/",
+      "type": "match",
+      "status": "completed",
+      "teamLogo": "FAREHAM_RHINOS_LOGO.png",
+      "opponentLogo": "portsmouth-destroyers.png"
+    },
+    {
+      "id": "2026-11-29-reg-black-guildford",
+      "date": "2026-11-29",
+      "time": "14:00",
+      "season": "2026/27",
+      "competition": "South-East Regional League Division 1",
+      "team": "Rhinos Black",
+      "opponent": "Guildford Inferno",
+      "rhinosScore": 71,
+      "opponentScore": 35,
+      "source": "https://www.tchoukball.org.uk/tch/serl1-2027/",
+      "type": "match",
+      "status": "completed",
+      "teamLogo": "FAREHAM_RHINOS_LOGO.png",
+      "opponentLogo": "guildford.png"
     }
   ]
 }
